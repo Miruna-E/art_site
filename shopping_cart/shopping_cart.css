@@ -1,3 +1,13 @@
+#cart_free_shipping_message_container{
+    display: flex;
+    width: 100%;
+    height: fit-content;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+}
+
 #cart_listings_container, #coupons_container{
     display: block;
     justify-self: center;
